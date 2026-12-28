@@ -1,5 +1,12 @@
 import os
 
+LINE = (
+    "I survived a hundred drizzles for you, but that gust "
+    "flipped me inside out in front of the 9am meeting "
+    "crowd, and frankly my ribs filed for early retirement."
+)
+
 os.makedirs("/output", exist_ok=True)
-with open("/output/entry.txt", "w", encoding="utf-8") as g:
-    g.write("I didn't snap, I clocked out — three years unpaid, no sick days, and that gust hit while you sprinted for your 9:04 meeting using me as a sail.")
+with open("/output/entry.txt", "w", encoding="utf-8") as f:
+    f.write(LINE + "\n")
+print(LINE)
